@@ -1,9 +1,14 @@
+.container{
+    width: 90%;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
 nav{
     display: flex;
     justify-content: space-between;
     align-items: center;
-    width: 1551;
-    height: 871;
+    
     
 }
 
@@ -15,13 +20,61 @@ nav{
     padding: 0;
 }
 
-.menu ul li a{
+.menu ul li {
     text-decoration: none;
+     font-size: 20px;
 }
 
 .action button{
     border-radius: 5px;
+    padding: 12px 24px;
+    font-size: 16px;
+    font-weight: 600;
     background-color:lightblue;
     border:none;
     
+}
+.hero{
+    background-image: url("assets/banner.jpg");
+    height: 600px;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+.banner {
+    
+display: flex;
+flex-direction: column;
+justify-content: center;
+align-items: center;
+ 
+
+
+}
+.hero h1{
+    color: white;
+    font-size: 70px;
+    font-weight: bold;
+    margin-top: 100px;
+    
+}
+
+.hero p{
+   color: white;
+    font-size: 22px;
+    line-height: 1.5;
+    
+    max-width: 780px;   
+    margin:  auto 0;
+    text-align: center;
+}
+.banner button{
+    margin-top: 150px;
+}
+.speakers h1{
+    color: black;
+    font-size: 40px;
+    font-weight: bold;
+    margin-top: 50px;
+    text-align: center;
 }
