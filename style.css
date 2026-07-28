@@ -327,3 +327,125 @@ align-items: center;
     border: 1px solid black;
     color: black;
 }
+
+
+.hackathon{
+    margin:120px 0;
+    
+}
+
+.hackathon-content{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    gap:60px;
+    max-width: 1150px;
+    margin: 0 auto;
+}
+
+
+.hackathon-left{
+    flex:1;
+}
+
+.hackathon-left h2{
+    font-size:48px;
+    margin-bottom:15px;
+}
+
+.hackathon-left h3{
+    font-size:40px;
+    margin-bottom:25px;
+}
+
+.hackathon-left em{
+    color:royalblue;
+}
+
+.hackathon-left p{
+    font-size:18px;
+    color:gray;
+    line-height:1.8;
+    margin-bottom:35px;
+}
+
+.hackathon-btn button{
+
+    padding:16px 32px;
+
+    border:none;
+
+    border-radius:8px;
+
+    background:royalblue;
+
+    color:white;
+
+    font-size:17px;
+
+    font-weight:bold;
+
+    cursor:pointer;
+}
+
+
+.hackathon-right{
+
+    flex:1;
+
+    display:grid;
+
+    grid-template-columns:repeat(2,1fr);
+
+    gap:25px;
+
+}
+
+.hackathon-card{
+
+    background:white;
+
+    border:2px solid whitesmoke;
+
+    border-radius:12px;
+
+    padding:25px;
+
+    text-align:center;
+
+    box-shadow:0 4px 12px silver;
+
+}
+
+.card-icon img{
+
+    width:60px;
+
+    height:60px;
+
+    margin-bottom:20px;
+
+}
+
+.card-content h4{
+
+    font-size:26px;
+
+    margin-bottom:15px;
+
+}
+
+.card-content p{
+
+    color:gray;
+
+    line-height:1.6;
+
+    font-size:16px;
+
+}
+.hackathon-btn button:hover{
+
+    background:blue;
+
+}
