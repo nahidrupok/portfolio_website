@@ -40,6 +40,15 @@ nav{
     background-size: cover;
     background-position: center;
     background-repeat: no-repeat;
+     position:relative;
+}
+
+.hero::before{
+    content:"";
+    position:absolute;
+    inset:0;
+    background:black;
+    opacity:.4;
 }
 .banner {
     
@@ -47,6 +56,8 @@ display: flex;
 flex-direction: column;
 justify-content: center;
 align-items: center;
+position:relative;
+z-index:1;
  
 
 
@@ -447,5 +458,123 @@ align-items: center;
 .hackathon-btn button:hover{
 
     background:blue;
+
+}
+
+.footer{
+
+    margin-top:100px;
+
+    padding:10px 0 5px;
+
+    background:rgb(13, 27, 42);
+    width: 100%;
+    max-width: 1500px;
+    margin: 0 auto;
+    padding:0 50px;
+    box-sizing:border-box;
+
+}
+
+
+.footer-top{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+}
+
+
+.footer-logo{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:1px;
+
+}
+
+
+.footer-logo img{
+
+    width:110px;
+
+    height:40px;
+
+}
+
+
+.social-links{
+
+    display:flex;
+
+    gap:10px;
+
+}
+
+
+.social-links a{
+
+    width:40px;
+
+    height:40px;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    border-radius:50%;
+
+    
+
+}
+
+
+.social-links img{
+
+    width:22px;
+
+    height:22px;
+
+}
+
+
+.footer hr{
+
+    margin:35px 0 20px;
+
+    border:none;
+
+    border-top:1px solid lightgray;
+
+}
+
+.footer-bottom{
+
+    text-align:center;
+
+}
+
+
+.footer-bottom p{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    color:gray;
+
+    font-size:15px;
+
+    margin:0;
+    
 
 }
